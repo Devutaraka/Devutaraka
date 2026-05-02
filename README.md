@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Devu Taraka 👋
 
-<!--
-**Devutaraka/Devutaraka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Developer  
+☁️ Cloud Computing Enthusiast  
+🚀 Building Full Stack Projects  
 
-Here are some ideas to get you started:
+## Skills
+- C, C++, Python, Java
+- JavaScript, Node.js, React
+- SQL, Cloud Computing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Banking Management System
+- Full Stack Notes App
+- MERN Todo App
+- Flask API
+
+## Links
+GitHub: https://github.com/Devutaraka
+Portfolio: (your website link)
